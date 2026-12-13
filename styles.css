@@ -398,7 +398,7 @@ body.has-pointer .cursor-glow { opacity: 1; }
   display: grid;
   gap: .12em;
   font: 800 clamp(3rem, 6.2vw, 6.1rem)/.92 var(--display);
-  letter-spacing: -.04em;
+  letter-spacing: -.048em;
 }
 .reveal-mask, .word-mask {
   display: inline-block;
@@ -462,7 +462,7 @@ body.has-pointer .cursor-glow { opacity: 1; }
 .calendar-top { margin-bottom: 13px; color: #e7e5ff; }
 .calendar-kicker { display: inline-flex; align-items: center; gap: 7px; }
 .cal-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--violet); box-shadow: 0 0 8px var(--violet); }
-.calendar-count { font: 650 .72rem var(--mono); letter-spacing: .07em; font-variant-numeric: tabular-nums; color: var(--accent); }
+.calendar-count { font: 600 .72rem var(--mono); letter-spacing: .07em; font-variant-numeric: tabular-nums; color: var(--accent); }
 .calendar-stack { position: relative; perspective: 1050px; isolation: isolate; }
 .calendar-stack::before, .calendar-stack::after {
   content: '';
@@ -1206,7 +1206,7 @@ body.has-pointer .cursor-glow { opacity: 1; }
 .work.is-pinned .work-sticky { position: sticky; top: var(--header); height: var(--work-pane); padding-block: 16px; }
 .work-heading { display: flex; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: clamp(14px, 2.5vh, 22px); }
 .section-label { color: var(--violet); margin-bottom: 6px; }
-.work h2, .story h2, .contact h2 { font: 800 clamp(2.4rem, 5.2vw, 5.1rem)/.98 var(--display); letter-spacing: -.04em; text-wrap: balance; }
+.work h2, .story h2, .contact h2 { font: 800 clamp(2.4rem, 5.2vw, 5.1rem)/.98 var(--display); letter-spacing: -.048em; text-wrap: balance; }
 .work-intro { max-width: 340px; color: var(--muted); font-size: .94rem; line-height: 1.5; }
 
 .gallery-hall {
@@ -1783,7 +1783,7 @@ body.has-pointer .cursor-glow { opacity: 1; }
   box-shadow: 0 0 0 6px color-mix(in srgb, var(--violet) 26%, transparent), 0 0 18px var(--violet);
 }
 .timeline-date { display: block; color: var(--violet); margin-bottom: 6px; }
-.timeline-item h3 { max-width: 555px; font: 750 clamp(1.35rem, 2.3vw, 2.2rem)/1.15 var(--display); letter-spacing: -.03em; }
+.timeline-item h3 { max-width: 555px; font: 700 clamp(1.35rem, 2.3vw, 2.2rem)/1.14 var(--display); letter-spacing: -.038em; }
 .timeline-org { margin-top: 8px; font-weight: 700; color: var(--text); }
 .timeline-desc { margin-top: 6px; color: var(--muted); }
 
@@ -1882,7 +1882,7 @@ body.has-pointer .cursor-glow { opacity: 1; }
   gap: 4px;
 }
 .cert-issuer { font: 700 .64rem/1.2 var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--violet); }
-.cert-card strong { font: 750 .92rem/1.25 var(--display); color: var(--text); }
+.cert-card strong { font: 700 .92rem/1.25 var(--display); color: var(--text); }
 .cert-card p { font-size: .8rem; line-height: 1.45; color: var(--muted); }
 
 /* =========================================================
@@ -1976,7 +1976,7 @@ body.has-pointer .cursor-glow { opacity: 1; }
 }
 .project-editorial-title {
   font: 800 clamp(2.35rem, 5vw, 4.1rem)/.96 var(--display);
-  letter-spacing: -.045em;
+  letter-spacing: -.05em;
   color: var(--text);
 }
 .project-editorial-sub {
@@ -2364,7 +2364,7 @@ body.has-pointer .cursor-glow { opacity: 1; }
 .flow-card.is-focused .flow-card-highlight { border-color: var(--tone-color, var(--accent)); }
 .flow-card h3 {
   font: 800 clamp(1.42rem, 2.5vw, 2.15rem)/1.12 var(--display);
-  letter-spacing: -.03em;
+  letter-spacing: -.038em;
   color: var(--text);
   overflow-wrap: break-word;
   transform: translateY(calc((1 - var(--card-focus, 1)) * 5px));
