@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en" data-theme="night" data-section="home">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mayank Shrivastava’s marketing portfolio. Explore creator partnerships, campaign work, client acquisition, and consumer research.">
+  <meta name="theme-color" content="#050711">
+  <title>Mayank Shrivastava | Marketing Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="ambient-aurora" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="frame header-inner">
+      <a class="wordmark" href="#home" aria-label="Mayank Shrivastava, home"><span class="monogram" data-profile="initials">MS</span><span data-profile="name">Mayank Shrivastava</span></a>
+      <nav id="navigation" class="site-nav" aria-label="Primary">
+        <a href="#work">Work</a><a href="#story">About</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="header-meta">
+        <span data-profile="timeLabel">India</span> <time class="clock">IST</time>
+      </div>
+      <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">Menu</button>
+    </div>
+    <div class="reading-progress" aria-hidden="true"></div>
+  </header>
+
+  <button class="theme-cord" type="button" role="switch" aria-checked="true" aria-label="Dark mode" title="Pull to switch to light mode">
+    <span class="cord-line" aria-hidden="true"></span><span class="cord-handle" aria-hidden="true"></span>
+  </button>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="home" aria-labelledby="home-title">
+      <div class="hero-visual">
+        <img class="hero-photo" data-photo="hero" src="assets/profile.jpeg" width="966" height="1280" fetchpriority="high" alt="Mayank Shrivastava in front of an illuminated moon">
+      </div>
+      <canvas class="ambient-canvas" aria-hidden="true"></canvas>
+      <div class="frame hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-kicker"><span class="kicker-pulse" aria-hidden="true"></span>MBA+PGPCE · Marketing Portfolio <span class="kicker-rule" aria-hidden="true"></span> <span data-profile="location">Ahmedabad, India</span></p>
+          <h1 id="home-title"><span>I’m <span data-profile="firstName">Mayank</span><span class="heading-dot">.</span></span><em>Marketing in motion.</em></h1>
+          <p class="hero-description" data-profile="intro">I’m Mayank, an MBA Marketing student. My work spans creator partnerships, brand campaigns, and client acquisition.</p>
+
+          <section class="calendar" aria-label="Ability calendar">
+            <div class="calendar-top">
+              <span class="eyebrow calendar-kicker"><span class="cal-dot" aria-hidden="true"></span>Ability calendar</span>
+              <span class="calendar-count" aria-hidden="true">01 / 05</span>
+            </div>
+            <div class="calendar-stack">
+              <div class="calendar-binding" aria-hidden="true"><span></span><span></span></div>
+              <button class="calendar-turn" type="button" aria-label="Turn to the next ability" aria-describedby="ability-title">
+                <span class="calendar-page" id="ability-page" data-tone="clay">
+                  <span class="page-label eyebrow">Strategy &amp; execution</span>
+                  <span class="page-title" id="ability-title">Marketing</span>
+                  <span class="page-note">Planning and coordinating campaigns with real deliverables.</span>
+                  <span class="page-fold" aria-hidden="true"></span>
+                </span>
+              </button>
+            </div>
+            <div class="calendar-controls">
+              <button class="calendar-details" type="button" aria-haspopup="dialog">View ability card <span aria-hidden="true">&#8599;</span></button>
+              <div class="calendar-arrows">
+                <button class="icon-button calendar-prev" type="button" aria-label="Previous ability">&#8592;</button>
+                <button class="icon-button calendar-next" type="button" aria-label="Next ability">&#8594;</button>
+              </div>
+            </div>
+            <p class="sr-only calendar-status" role="status"></p>
+          </section>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">&#8599;</span></a>
+            <button class="button button-outline" type="button" data-profile-open aria-haspopup="dialog">About me</button>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-hidden="true">
+          <div class="hero-impact-card">
+            <div class="impact-card-head">
+              <span class="orbital-ring"></span>
+              <span class="eyebrow">Impact Snapshot</span>
+            </div>
+            <div class="impact-metrics">
+              <div><strong>500+</strong><span>Creators Scouted</span></div>
+              <div><strong>8+</strong><span>Brand Campaigns</span></div>
+              <div><strong>&#8377;41K</strong><span>15-Day Agency Rev</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-meta frame">
+        <span class="availability"><i aria-hidden="true"></i><span data-profile="availability">Open to marketing opportunities</span></span>
+        <a href="#work">Scroll to explore <span aria-hidden="true">&#8595;</span></a>
+      </div>
+    </section>
+
+    <section id="work" class="work" aria-labelledby="work-title">
+      <div class="work-sticky">
+        <div class="frame work-heading" data-reveal>
+          <div>
+            <p class="eyebrow section-label">Selected work</p>
+            <h2 id="work-title">Behind the doors<span class="heading-dot">.</span></h2>
+          </div>
+          <p class="work-intro">Click any door to swing it open and trigger the animated project cards inside.</p>
+        </div>
+        <div class="gallery-hall">
+          <div class="hall-lights" aria-hidden="true"></div>
+          <div class="frame gallery" role="region" aria-label="Project doors" tabindex="0">
+            <div class="gallery-track"></div>
+          </div>
+        </div>
+        <div class="frame gallery-footer">
+          <span class="gallery-tip">Scroll or drag to browse · Click a door to open</span>
+          <div class="gallery-meter" aria-hidden="true"><span></span></div>
+          <div class="gallery-controls">
+            <button class="icon-button gallery-prev" type="button" aria-label="Scroll to previous doors">&#8592;</button>
+            <button class="icon-button gallery-next" type="button" aria-label="Scroll to next doors">&#8594;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="story" aria-labelledby="story-title">
+      <div class="frame story-grid">
+        <div class="story-heading">
+          <p class="eyebrow section-label">Experience &amp; education</p>
+          <h2 id="story-title">My story<span class="heading-dot">.</span></h2>
+          <figure class="story-portrait" data-reveal>
+            <div class="story-photo-stack" aria-live="off"></div>
+            <figcaption>
+              <div class="story-caption-left">
+                <span class="year-window" aria-hidden="true"><span class="story-year">2026</span></span>
+                <span class="story-milestone-label">MBA Marketing (MBA+PGPCE)</span>
+              </div>
+              <div class="story-caption-right">
+                <div class="story-dots" aria-label="Story milestones"></div>
+                <span class="story-position" aria-hidden="true">01 / 05</span>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+        <ol class="timeline"></ol>
+      </div>
+    </section>
+
+    <footer id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="frame contact-body" data-reveal>
+        <div>
+          <p class="availability eyebrow"><i aria-hidden="true"></i><span data-profile="availability">Open to marketing opportunities</span></p>
+          <h2 id="contact-title">Let’s talk<span class="heading-dot">.</span></h2>
+          <p>Looking for a marketing intern or full-time MBA Marketing candidate? Let’s connect and discuss how I can add value.</p>
+        </div>
+        <button class="button contact-action" type="button" aria-haspopup="dialog" data-contact-open>Get in touch</button>
+      </div>
+      <div class="frame footer-meta">
+        <span>&copy; <span class="current-year">2026</span> <span data-profile="name">Mayank Shrivastava</span></span>
+        <div class="footer-links">
+          <a href="mailto:mayank.mba25@nbs.edu.in">mayank.mba25@nbs.edu.in</a>
+          <a href="tel:+919691099614">+91 96910 99614</a>
+          <a href="https://www.linkedin.com/in/mayank0109/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+        </div>
+        <a href="#home">Back to top <span aria-hidden="true">&#8593;</span></a>
+      </div>
+    </footer>
+  </main>
+
+  <dialog class="detail-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <div class="dialog-title-group">
+          <p class="eyebrow dialog-kicker"></p>
+          <h2 id="dialog-title"></h2>
+        </div>
+        <div class="dialog-header-actions">
+          <div class="door-nav-controls" hidden>
+            <button class="pill-toggle flow-toggle" type="button" aria-pressed="true" title="Toggle animated card auto-flow">
+              <span class="flow-dot" aria-hidden="true"></span><span class="flow-label">Auto-flow</span>
+            </button>
+            <button class="icon-button door-modal-prev" type="button" aria-label="Previous project door">&#8592;</button>
+            <button class="icon-button door-modal-next" type="button" aria-label="Next project door">&#8594;</button>
+          </div>
+          <button class="icon-button dialog-close" type="button" aria-label="Close dialog" autofocus>&times;</button>
+        </div>
+      </div>
+      <div class="dialog-body"></div>
+    </div>
+  </dialog>
+  <noscript><p class="noscript">Enable JavaScript to explore the ability calendar and open projects.</p></noscript>
+</body>
+</html>
