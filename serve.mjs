@@ -17,6 +17,7 @@ const types = {
   '.webp': 'image/webp',
   '.avif': 'image/avif',
   '.woff2': 'font/woff2',
+  '.pdf': 'application/pdf',
 };
 const assetsPath = resolve(base, 'assets') + sep;
 

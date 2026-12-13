@@ -8,7 +8,7 @@
   <title>Mayank Shrivastava | Marketing Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="content.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.min.js" defer></script>
@@ -42,13 +42,14 @@
   <main id="main" tabindex="-1">
     <section class="hero" id="home" aria-labelledby="home-title">
       <div class="hero-visual">
+        <div class="hero-moon-halo" aria-hidden="true"></div>
         <img class="hero-photo" data-photo="hero" src="assets/profile.jpeg" width="966" height="1280" fetchpriority="high" alt="Mayank Shrivastava in front of an illuminated moon">
       </div>
       <canvas class="ambient-canvas" aria-hidden="true"></canvas>
       <div class="frame hero-grid">
         <div class="hero-copy">
           <p class="eyebrow hero-kicker"><span class="kicker-pulse" aria-hidden="true"></span>MBA+PGPCE · Marketing Portfolio <span class="kicker-rule" aria-hidden="true"></span> <span data-profile="location">Ahmedabad, India</span></p>
-          <h1 id="home-title"><span>I’m <span data-profile="firstName">Mayank</span><span class="heading-dot">.</span></span><em>Marketing in motion.</em></h1>
+          <h1 id="home-title"><span class="reveal-mask"><span class="reveal-line">I’m <span data-profile="firstName">Mayank</span><span class="heading-dot">.</span></span></span><em class="reveal-words"><span class="word-mask"><span class="word-inner">Marketing</span></span> <span class="word-mask"><span class="word-inner">in</span></span> <span class="word-mask"><span class="word-inner">motion.</span></span></em></h1>
           <p class="hero-description" data-profile="intro">I’m Mayank, an MBA Marketing student. My work spans creator partnerships, brand campaigns, and client acquisition.</p>
 
           <section class="calendar" aria-label="Ability calendar">
@@ -68,7 +69,7 @@
               </button>
             </div>
             <div class="calendar-controls">
-              <button class="calendar-details" type="button" aria-haspopup="dialog">View ability card <span aria-hidden="true">&#8599;</span></button>
+              <button class="calendar-details" type="button" aria-haspopup="dialog">View ability card <span class="arrow-glyph" aria-hidden="true">&#8599;</span></button>
               <div class="calendar-arrows">
                 <button class="icon-button calendar-prev" type="button" aria-label="Previous ability">&#8592;</button>
                 <button class="icon-button calendar-next" type="button" aria-label="Next ability">&#8594;</button>
@@ -78,8 +79,9 @@
           </section>
 
           <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">&#8599;</span></a>
+            <a class="button button-primary" href="#work">Explore my work <span class="arrow-glyph" aria-hidden="true">&#8599;</span></a>
             <button class="button button-outline" type="button" data-profile-open aria-haspopup="dialog">About me</button>
+            <a class="button button-outline button-compact" href="assets/Mayank_Shrivastava_Resume.pdf" download="Mayank_Shrivastava_Resume.pdf">Download Resume <span class="arrow-glyph arrow-down" aria-hidden="true">&#8595;</span></a>
           </div>
         </div>
 
@@ -154,16 +156,71 @@
 
     <footer id="contact" class="contact" aria-labelledby="contact-title">
       <div class="frame contact-body" data-reveal>
-        <div>
+        <div class="contact-copy">
           <p class="availability eyebrow"><i aria-hidden="true"></i><span data-profile="availability">Open to marketing opportunities</span></p>
           <h2 id="contact-title">Let’s talk<span class="heading-dot">.</span></h2>
           <p>Looking for a marketing intern or full-time MBA Marketing candidate? Let’s connect and discuss how I can add value.</p>
+          <button class="button button-primary contact-action" type="button" aria-haspopup="dialog" data-contact-open>Get in touch <span class="arrow-glyph" aria-hidden="true">&#8599;</span></button>
         </div>
-        <button class="button contact-action" type="button" aria-haspopup="dialog" data-contact-open>Get in touch</button>
+        <div class="contact-visual">
+          <button class="contact-envelope-btn" type="button" aria-label="Open contact form" aria-haspopup="dialog" data-contact-open>
+            <svg class="contact-envelope-svg" viewBox="0 0 320 230" fill="none" aria-hidden="true">
+              <defs>
+                <radialGradient id="envHalo" cx="50%" cy="54%" r="48%">
+                  <stop offset="0%" stop-color="#8b6eff" stop-opacity=".46"/>
+                  <stop offset="55%" stop-color="#4e38a8" stop-opacity=".18"/>
+                  <stop offset="100%" stop-color="#110f24" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="envBack" x1="80" y1="30" x2="240" y2="180" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9fe82e"/><stop offset="100%" stop-color="#609e12"/>
+                </linearGradient>
+                <linearGradient id="envCard" x1="100" y1="38" x2="215" y2="145" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#fffdf8"/><stop offset="100%" stop-color="#e5dfd1"/>
+                </linearGradient>
+                <linearGradient id="envSideL" x1="78" y1="90" x2="164" y2="165" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#b4f646"/><stop offset="100%" stop-color="#75b91a"/>
+                </linearGradient>
+                <linearGradient id="envSideR" x1="242" y1="90" x2="156" y2="165" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#a2eb35"/><stop offset="100%" stop-color="#5d9612"/>
+                </linearGradient>
+                <linearGradient id="envBottom" x1="160" y1="108" x2="160" y2="188" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#c3ff59"/><stop offset="42%" stop-color="#95dd29"/><stop offset="100%" stop-color="#67a616"/>
+                </linearGradient>
+                <filter id="envSoftShadow" x="-15%" y="-15%" width="130%" height="140%">
+                  <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#050410" flood-opacity=".55"/>
+                </filter>
+              </defs>
+              <ellipse cx="160" cy="122" rx="145" ry="96" fill="url(#envHalo)"/>
+              <ellipse class="env-orbit" cx="160" cy="122" rx="124" ry="42" transform="rotate(-18 160 122)" stroke="#d9d3ff" stroke-opacity=".42" stroke-width="1.5" stroke-dasharray="3 5"/>
+              <ellipse class="env-ground-shadow" cx="160" cy="196" rx="68" ry="11" fill="#050410" fill-opacity=".58"/>
+              <path class="env-spark env-spark-1" d="M266 50l1.6 4.4 4.4 1.6-4.4 1.6-1.6 4.4-1.6-4.4-4.4-1.6 4.4-1.6 1.6-4.4Z" fill="#dcff98"/>
+              <path class="env-spark env-spark-2" d="M52 132l1.2 3.3 3.3 1.2-3.3 1.2-1.2 3.3-1.2-3.3-3.3-1.2 3.3-1.2 1.2-3.3Z" fill="#b7a6ff"/>
+              <circle class="env-spark env-spark-3" cx="256" cy="154" r="2.2" fill="#dcff98"/>
+              <g class="env-float">
+                <g class="env-group" transform="rotate(-8 160 120)" filter="url(#envSoftShadow)">
+                  <!-- Open back flap & interior pocket -->
+                  <path d="M78 88 L160 28 L242 88 L238 178 C238 184 233 188 227 188 L93 188 C87 188 82 184 82 178 Z" fill="url(#envBack)" stroke="#d8ff7a" stroke-opacity=".45" stroke-width="1"/>
+                  <path d="M84 90 L160 144 L236 90 L160 36 Z" fill="#4f820e" fill-opacity=".68"/>
+                  <!-- Cream letter rising cleanly inside -->
+                  <g class="env-letter">
+                    <rect x="96" y="42" width="128" height="106" rx="8" fill="url(#envCard)" stroke="#ffffff" stroke-opacity=".65" stroke-width="1"/>
+                    <line x1="114" y1="68" x2="188" y2="68" stroke="#c8c0af" stroke-width="2.2" stroke-linecap="round"/>
+                    <line x1="114" y1="82" x2="168" y2="82" stroke="#d9d2c3" stroke-width="2" stroke-linecap="round"/>
+                  </g>
+                  <!-- Volumetric 3D front envelope pockets -->
+                  <path d="M78 88 L160 144 L82 182 C80 180 78 177 78 173 Z" fill="url(#envSideL)"/>
+                  <path d="M242 88 L160 144 L238 182 C240 180 242 177 242 173 Z" fill="url(#envSideR)"/>
+                  <path d="M80 182 L152 126 C157 122 163 122 168 126 L240 182 C237 186 232 188 226 188 L94 188 C88 188 83 186 80 182 Z" fill="url(#envBottom)" stroke="#dbff8c" stroke-opacity=".55" stroke-width=".9"/>
+                </g>
+              </g>
+            </svg>
+          </button>
+        </div>
       </div>
       <div class="frame footer-meta">
         <span>&copy; <span class="current-year">2026</span> <span data-profile="name">Mayank Shrivastava</span></span>
         <div class="footer-links">
+          <a href="assets/Mayank_Shrivastava_Resume.pdf" download="Mayank_Shrivastava_Resume.pdf">Resume (PDF) &#8595;</a>
           <a href="mailto:mayank.mba25@nbs.edu.in">mayank.mba25@nbs.edu.in</a>
           <a href="tel:+919691099614">+91 96910 99614</a>
           <a href="https://www.linkedin.com/in/mayank0109/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
@@ -177,13 +234,17 @@
     <div class="dialog-inner">
       <div class="dialog-header">
         <div class="dialog-title-group">
-          <p class="eyebrow dialog-kicker"></p>
+          <div class="dialog-breadcrumb">
+            <button class="door-back-btn" type="button" hidden>&#8592; All doors</button>
+            <p class="eyebrow dialog-kicker"></p>
+          </div>
           <h2 id="dialog-title"></h2>
+          <p class="dialog-subtitle" hidden></p>
         </div>
         <div class="dialog-header-actions">
           <div class="door-nav-controls" hidden>
             <button class="pill-toggle flow-toggle" type="button" aria-pressed="true" title="Toggle animated card auto-flow">
-              <span class="flow-dot" aria-hidden="true"></span><span class="flow-label">Auto-flow</span>
+              <span class="flow-dot" aria-hidden="true"></span><span class="flow-label">Auto-flow</span><span class="flow-progress" aria-hidden="true"></span>
             </button>
             <button class="icon-button door-modal-prev" type="button" aria-label="Previous project door">&#8592;</button>
             <button class="icon-button door-modal-next" type="button" aria-label="Next project door">&#8594;</button>

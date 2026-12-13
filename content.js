@@ -13,6 +13,7 @@ window.portfolio = {
     phone: '+91 96910 99614',
     phoneHref: '+919691099614',
     linkedin: 'https://www.linkedin.com/in/mayank0109/',
+    resume: { src: 'assets/Mayank_Shrivastava_Resume.pdf', filename: 'Mayank_Shrivastava_Resume.pdf' },
     photos: {
       hero: { src: 'assets/profile.jpeg', alt: 'Mayank Shrivastava in front of an illuminated moon' },
       about: { src: 'assets/professional.jpeg', alt: 'Mayank Shrivastava in a navy suit' },
@@ -43,38 +44,43 @@ window.portfolio = {
   abilities: [
     {
       title: 'Marketing',
-      label: 'Strategy & IMC',
-      note: 'Planning and coordinating integrated campaigns, brand communication, and go-to-market execution.',
+      label: 'Core & IMC strategy',
+      note: 'Planning and executing influencer marketing, integrated campaigns, brand communication, and go-to-market plans.',
       tone: 'clay',
-      skills: ['Campaign management', 'IMC planning', 'Go-to-market strategy', 'SEO/SEM & Paid Ads'],
+      skills: ['Influencer Marketing', 'Campaign Management', 'Brand Communication', 'IMC & GTM Strategy'],
+      scores: [94, 92, 89, 86],
     },
     {
       title: 'Creator partnerships',
-      label: 'Influencer marketing',
-      note: 'Scouting creators aligned with brand and audience fit, running outreach, and managing talent relationships.',
+      label: 'Talent & outreach',
+      note: 'Scouting 500+ creators across HashFame and Qoruz, executing personalized outreach, and leading exclusive talent signings.',
       tone: 'olive',
-      skills: ['Creator scouting', 'HashFame & Qoruz', 'Personalized outreach', 'Talent management'],
+      skills: ['Creator Scouting', 'HashFame & Qoruz', 'Personalized Outreach', 'Exclusive Management'],
+      scores: [95, 92, 93, 88],
     },
     {
       title: 'Content design',
-      label: 'Social & visual content',
-      note: 'Crafting HubSpot-certified content strategies, social reels, and visual assets powered by modern creative tools.',
+      label: 'Creative & AI tools',
+      note: 'Crafting HubSpot-certified content strategies, social reels, and visual assets using Canva and Generative AI tools.',
       tone: 'slate',
-      skills: ['Canva', 'Content marketing', 'Reel storytelling', 'Generative AI Tools'],
+      skills: ['Canva & Visual Craft', 'Content Marketing', 'Reel Storytelling', 'Generative AI Tools'],
+      scores: [91, 90, 88, 92],
     },
     {
       title: 'Client acquisition',
       label: 'Business development',
-      note: 'Acquiring clients through personal networking, customer needs assessment, and customized solution pitching.',
+      note: 'Closing clients through personal networking, customer needs assessment, tailored service pitches, and CRM servicing.',
       tone: 'amber',
-      skills: ['Personal networking', 'Needs assessment', 'Customized pitching', 'Client relationships'],
+      skills: ['Business Development', 'Needs Assessment', 'Solution Pitching', 'Client Management'],
+      scores: [90, 88, 91, 89],
     },
     {
       title: 'Consumer research',
       label: 'Research & analytics',
-      note: 'Running primary surveys and on-ground field studies to decode consumer trust, pricing, and buying behaviour.',
+      note: 'Running primary Likert surveys and on-ground field studies analysed with Google Sheets, MS Excel, PowerPoint, and Word.',
       tone: 'plum',
-      skills: ['Primary & field research', 'Consumer behaviour', 'Google Sheets & MS Excel', 'MS PowerPoint & Word'],
+      skills: ['Primary & Field Survey', 'Consumer Behaviour', 'Google Sheets & Excel', 'PowerPoint & Word'],
+      scores: [91, 89, 88, 86],
     },
   ],
   projects: [
@@ -86,7 +92,14 @@ window.portfolio = {
       tone: 'olive',
       metric: '500+',
       artLabel: 'Creators evaluated',
-      summary: 'Evaluated 500+ creator profiles, ran high-volume personalized outreach, and signed two exclusive talent partnerships.',
+      banner: {
+        stats: [
+          { value: '500+', label: 'Creators evaluated' },
+          { value: '8+', label: 'Exclusive management' },
+        ],
+        emblem: { type: 'creators', title: '30 / day', subtitle: 'Personalized outreach' },
+      },
+      summary: 'Evaluated 500+ creator profiles, ran high-volume personalized outreach, and brought 8+ creators under exclusive talent management.',
       companyLink: {
         name: 'Gen C Media',
         handle: '@gencmedia.in',
@@ -95,10 +108,14 @@ window.portfolio = {
         initials: 'GC',
       },
       tags: ['Instagram', 'HashFame', 'Qoruz', 'Talent Management'],
+      photos: [
+        { src: 'assets/gen c media.jpeg', alt: 'GenC Media Certificate of Internship awarded to Mayank Shrivastava', position: '50% 48%' },
+        { src: 'assets/gen c media 2.png', alt: 'Creator evaluation and outreach pipeline spreadsheet at GenC Media', position: '50% 35%' },
+      ],
       details: [
         'Evaluated 500+ creator profiles using Instagram, HashFame, and Qoruz to identify talent aligned with brand and audience requirements.',
         'Executed up to 30 personalized outreach emails per day to build a pipeline of potential creators.',
-        'Converted two creators into exclusive talent management partnerships through personalized outreach and relationship building.',
+        'Converted more than 8 creators into exclusive talent management partnerships through personalized outreach and relationship building.',
       ],
       cards: [
         {
@@ -114,6 +131,9 @@ window.portfolio = {
           highlight: 'Instagram · HashFame · Qoruz',
           body: 'Cross-referenced engagement metrics, niche alignment, and content quality across leading influencer intelligence tools to build curated shortlists.',
           tags: ['Instagram', 'HashFame', 'Qoruz', 'Audience Fit'],
+          photos: [
+            { src: 'assets/gen c media 2.png', alt: 'Creator evaluation and outreach spreadsheet built during the GenC Media internship', position: '50% 35%' },
+          ],
         },
         {
           kicker: '03 · Outreach Engine',
@@ -125,8 +145,11 @@ window.portfolio = {
         {
           kicker: '04 · Outcome',
           title: 'Exclusive talent conversions',
-          highlight: '2 Exclusive Signings',
-          body: 'Converted two creators into exclusive talent management partnerships through tailored communication and sustained relationship building.',
+          highlight: '8+ Exclusive Signings',
+          body: 'Converted more than 8 creators into exclusive talent management partnerships through tailored communication and sustained relationship building.',
+          photos: [
+            { src: 'assets/gen c media.jpeg', alt: 'GenC Media Certificate of Internship presented to Mayank Shrivastava', position: '50% 48%' },
+          ],
         },
         {
           kicker: '05 · Agency Link Preview',
@@ -147,6 +170,13 @@ window.portfolio = {
       tone: 'clay',
       metric: '8+',
       artLabel: 'Campaigns executed',
+      banner: {
+        stats: [
+          { value: '8+', label: 'Campaigns executed' },
+          { value: '30–40', label: 'Daily outreach calls' },
+        ],
+        emblem: { type: 'campaigns', title: '10 Links', subtitle: 'Company & brand accounts' },
+      },
       summary: 'Supported the execution of 8+ influencer marketing campaigns, coordinating brand–creator communication, negotiations, and deliverables.',
       companyLink: {
         name: 'Infloso AI',
@@ -156,6 +186,10 @@ window.portfolio = {
         initials: 'IN',
       },
       tags: ['Campaign Management', '30–40 Calls/Day', 'Approvals', 'Creator Insights'],
+      photos: [
+        { src: 'assets/infloso ai (2).jpeg', alt: 'Creator reel campaign coordinated for Jolger Active Life at Infloso AI', position: '50% 28%' },
+        { src: 'assets/infloso ai (1).jpeg', alt: 'FavHiker story collaboration coordinated via Infloso AI', position: '50% 45%' },
+      ],
       details: [
         'Supported the execution of 8+ influencer marketing campaigns, coordinating brand–creator communication, negotiations, and content deliverables.',
         'Conducted 30–40 daily outreach calls to identify, shortlist, and engage relevant influencers.',
@@ -183,6 +217,11 @@ window.portfolio = {
           highlight: 'Full Lifecycle',
           body: 'Coordinated product shipments, managed content draft approvals and revisions, and kept every creator deliverable on schedule.',
           tags: ['Product Shipments', 'Content Approvals', 'Timeline Ops'],
+          photos: [
+            { src: 'assets/infloso ai (3).jpeg', alt: 'Urban Mooch Charcoal Face & Beard Wash campaign story via Infloso AI', position: '50% 48%' },
+            { src: 'assets/infloso ai (4).jpeg', alt: 'Urban Mooch Spider Hair Wax product story via Infloso AI', position: '50% 48%' },
+            { src: 'assets/infloso ai (1).jpeg', alt: 'FavHiker influencer story collaboration via Infloso AI', position: '50% 45%' },
+          ],
         },
         {
           kicker: '04 · Performance Tracking',
@@ -208,6 +247,18 @@ window.portfolio = {
             { name: 'Soie Woman', handle: '@soiewoman', role: 'Campaign Brand', url: 'https://www.instagram.com/soiewoman?gwpx=eG13ajU3Y3B2NG1p', initials: 'SW' },
           ],
         },
+        {
+          kicker: '06 · Campaign Captures',
+          title: 'Creator reels & story deliverables',
+          highlight: '7 Live Deliverables',
+          body: 'Sample influencer deliverables coordinated across Jolger Active Life, Tarama Jeans, Reframe, Bad & Boujee India, Urban Mooch, and FavHiker.',
+          photos: [
+            { src: 'assets/infloso ai (2).jpeg', alt: 'Jolger Active Life fitness apparel creator reel', position: '50% 28%' },
+            { src: 'assets/infloso ai (5).jpeg', alt: 'Tarama Jeans creator fashion collaboration story', position: '50% 34%' },
+            { src: 'assets/infloso ai (6).jpeg', alt: 'Reframe eyewear creator reel collaboration', position: '50% 28%' },
+            { src: 'assets/infloso ai (7).jpeg', alt: 'Bad & Boujee India creator outfits reel', position: '50% 34%' },
+          ],
+        },
       ],
     },
     {
@@ -218,6 +269,13 @@ window.portfolio = {
       tone: 'slate',
       metric: '₹41K',
       artLabel: '1st Place · 15 days',
+      banner: {
+        stats: [
+          { value: '₹41,000', label: 'Team revenue in 15 days' },
+          { value: '2', label: 'Clients I acquired' },
+        ],
+        emblem: { type: 'trophy', title: '1st place', subtitle: 'Business Baazigar' },
+      },
       summary: 'Secured 1st place in Business Baazigar by acquiring clients and generating ₹41,000 in revenue within 15 days.',
       companyLink: {
         name: 'WeBridgify',
@@ -227,6 +285,10 @@ window.portfolio = {
         initials: 'WB',
       },
       tags: ['Client Acquisition', 'Customized Pitching', 'CRM', '1st Place'],
+      photos: [
+        { src: 'assets/webridgify (2).jpeg', alt: 'Handcrafted clay bottles and mugs shoot for Clay Vista by WeBridgify', position: '50% 48%' },
+        { src: 'assets/webridgify (1).jpeg', alt: 'Festive Navratri gift hamper content created for Clay Vista', position: '50% 52%' },
+      ],
       details: [
         'Secured first position in the Business Baazigar challenge at Narayana Business School by generating ₹41,000 in team revenue within 15 days.',
         'Acquired two clients through personal networking, customer needs assessment, and customized solution pitching.',
@@ -246,6 +308,9 @@ window.portfolio = {
           highlight: '2 Clients Acquired',
           body: 'Personally acquired two clients through networking, thorough customer needs assessment, and tailored digital service pitches.',
           tags: ['Personal Networking', 'Needs Assessment', 'Solution Pitching'],
+          photos: [
+            { src: 'assets/webridgify 6.jpeg', alt: 'CRM lead tracking and site-visit outreach reel produced for Qvoo', position: '50% 42%' },
+          ],
         },
         {
           kicker: '03 · Agency Execution',
@@ -253,6 +318,10 @@ window.portfolio = {
           highlight: 'Content & Servicing',
           body: 'Supported end-to-end digital marketing solutions, content creation (reels, shoots, and posts), and ongoing client relationship management.',
           tags: ['Digital Marketing', 'Content Creation', 'Client Management'],
+          photos: [
+            { src: 'assets/webridgify (1).jpeg', alt: 'Clay Vista festive Navratri gift hamper campaign content', position: '50% 52%' },
+            { src: 'assets/webridgify (2).jpeg', alt: 'Clay Vista handcrafted clayware outdoor product shoot', position: '50% 48%' },
+          ],
         },
         {
           kicker: '04 · Commercial Result',
@@ -274,6 +343,18 @@ window.portfolio = {
             { name: 'N+ Professional', handle: '@n_plus_professional', role: 'Client Brand', url: 'https://www.instagram.com/n_plus_professional?avpt=MTV3bmcxNGwwMDIxbA==', initials: 'NP' },
           ],
         },
+        {
+          kicker: '06 · Client Campaign Captures',
+          title: 'Reels & content produced for brands',
+          highlight: '7 Campaign Stills',
+          body: 'Deliverables crafted across Twisted Petal, Tea Taprri, Clay Vista, N+ Professional, and Qvoo during the Business Baazigar sprint.',
+          photos: [
+            { src: 'assets/webridgify (3).jpeg', alt: 'Vitamin C face wash reel produced for N+ Professional', position: '50% 45%' },
+            { src: 'assets/webridgify (4).jpeg', alt: 'Lunch thali dining reel produced for Tea Taprri', position: '50% 42%' },
+            { src: 'assets/webridgify (5).jpeg', alt: 'Signature dish promotional reel for Tea Taprri', position: '50% 44%' },
+            { src: 'assets/webridgify 5.jpeg', alt: 'Handmade bouquet showcase reel produced for Twisted Petal', position: '50% 45%' },
+          ],
+        },
       ],
     },
     {
@@ -284,8 +365,19 @@ window.portfolio = {
       tone: 'plum',
       metric: '102+',
       artLabel: 'Survey & field studies',
+      banner: {
+        stats: [
+          { value: '102', label: 'Survey respondents' },
+          { value: '2', label: 'Primary & field studies' },
+        ],
+        emblem: { type: 'research', title: 'Field + Lab', subtitle: 'Trust & street pricing' },
+      },
       summary: 'Combined primary survey research (102 respondents) on influencer trust with an on-ground market field study on street vendors’ business practices.',
       tags: ['Primary Research', 'Field Study', 'Consumer Behaviour', 'Data Analysis'],
+      photos: [
+        { src: 'assets/research  (2).png', alt: 'Summer Internship Project report on Influencer Marketing & Consumer Trust at GenC Media', position: '50% 42%' },
+        { src: 'assets/research  (1).png', alt: 'Primary survey dataset with 102 respondents on consumer trust', position: '50% 30%' },
+      ],
       details: [
         'Conducted primary research with 102 respondents at Gen C Media to evaluate consumer trust and purchase intention towards influencer marketing.',
         'Conducted an on-ground field study (Sep–Nov 2025) interacting with street vendors to understand pricing, demand patterns, and customer behaviour.',
@@ -305,6 +397,10 @@ window.portfolio = {
           highlight: '102 Respondents',
           body: 'Conducted primary research with 102 respondents using Likert-scale questionnaires to evaluate how influencer marketing shapes consumer attitudes, trust, and buying intent.',
           tags: ['102 Respondents', 'Likert Scale', 'Influencer Trust'],
+          photos: [
+            { src: 'assets/research  (2).png', alt: 'Summer Internship Project cover page: Study on Consumer Trust and Buying Behaviour', position: '50% 42%' },
+            { src: 'assets/research  (1).png', alt: 'Primary survey dataset capturing 102 respondents across Likert trust metrics', position: '50% 30%' },
+          ],
         },
         {
           kicker: '03 · Field Study (Sep–Nov 2025)',
@@ -330,8 +426,19 @@ window.portfolio = {
       tone: 'amber',
       metric: '5+',
       artLabel: 'Institutional & TEDx events',
+      banner: {
+        stats: [
+          { value: '4–5', label: 'Major campus events' },
+          { value: '14–16', label: 'Committee team size' },
+        ],
+        emblem: { type: 'events', title: 'TEDxNBS', subtitle: 'Stage & aesthetics ops' },
+      },
       summary: 'Active Cultural Committee member & TEDxNarayanaBusinessSchool volunteer managing aesthetics, stage ops, logistics, and institutional milestones.',
       tags: ['Cultural Committee', 'TEDxNBS', 'Event Operations', 'HubSpot Certified'],
+      photos: [
+        { src: 'assets/tedx nbs.jpeg', alt: 'TEDxNarayanaBusinessSchool auditorium stage setup', position: '50% 45%' },
+        { src: 'assets/culcomm selection.jpeg', alt: 'Cultural Committee team on the Narayana Business School stage', position: '50% 38%' },
+      ],
       details: [
         'Active member of a 14–16-person Cultural Committee supporting planning and execution of 4–5 major institutional events (25th Anniversary Celebration, Convocation, Winter Carnival, Navratri festivities).',
         'Volunteered at TEDxNarayanaBusinessSchool (Nov 2025), leading decoration setup and visual aesthetics alongside stage coordination, logistics, and attendee flow.',
@@ -344,6 +451,10 @@ window.portfolio = {
           highlight: '14–16 Person Team',
           body: 'Active committee member supporting the end-to-end planning and on-ground execution of 4–5 flagship institutional events at Narayana Business School.',
           visual: 'events',
+          photos: [
+            { src: 'assets/culcomm selection.jpeg', alt: 'Cultural Committee team celebrating selection on the NBS auditorium stage', position: '50% 38%' },
+            { src: 'assets/culcomm.jpeg', alt: 'Cultural Committee team celebrating outdoors on campus', position: '50% 36%' },
+          ],
         },
         {
           kicker: '02 · Institutional Productions',
@@ -351,6 +462,10 @@ window.portfolio = {
           highlight: '4–5 Major Events',
           body: 'Part of the production team for the 25th Anniversary Celebration and Convocation, plus Winter Carnival and Navratri festivities—handling logistics and vendor communication.',
           tags: ['25th Anniversary', 'Convocation', 'Winter Carnival', 'Navratri'],
+          photos: [
+            { src: 'assets/winter carnival.jpeg', alt: 'Event crew at the NBS Winter Carnival celebration', position: '50% 42%' },
+            { src: 'assets/event 1.jpeg', alt: 'Organizing team at the Indradhanush campus event', position: '50% 42%' },
+          ],
         },
         {
           kicker: '03 · Volunteer Work (Nov 2025)',
@@ -358,6 +473,10 @@ window.portfolio = {
           highlight: 'Aesthetics & Stage Ops',
           body: 'Led decoration setup and visual aesthetics for TEDxNBS while managing stage coordination, vendor logistics, attendee flow, and real-time problem-solving.',
           tags: ['Visual Aesthetics', 'Stage Coordination', 'Attendee Flow'],
+          photos: [
+            { src: 'assets/tedx nbs.jpeg', alt: 'Main auditorium stage lit up for TEDxNarayanaBusinessSchool', position: '50% 45%' },
+            { src: 'assets/event 2.jpeg', alt: 'Student organizing and volunteer team supporting SMIT Foundation initiative', position: '50% 42%' },
+          ],
         },
         {
           kicker: '04 · Verified Credentials',
@@ -365,6 +484,16 @@ window.portfolio = {
           highlight: '2 Certifications',
           body: 'Completed both Content Marketing Certification (strategy, SEO, frameworks, distribution) and Digital Marketing Certification (social, email, paid ads, analytics).',
           tags: ['Content Marketing', 'Digital Marketing', 'HubSpot Academy'],
+        },
+        {
+          kicker: '05 · Campus Gallery',
+          title: 'Behind the scenes & leadership moments',
+          highlight: '8 Event Captures',
+          body: 'Highlights with the Cultural Committee and peers across campus initiatives, cultural celebrations, and classroom leadership sessions.',
+          photos: [
+            { src: 'assets/culcoomm2.jpeg', alt: 'Cultural Committee and student crew together on campus steps', position: '50% 48%' },
+            { src: 'assets/classroom.jpeg', alt: 'Classroom leadership interaction and team discussion at NBS', position: '50% 36%' },
+          ],
         },
       ],
     },
@@ -376,6 +505,13 @@ window.portfolio = {
       tone: 'rose',
       metric: '1st',
       artLabel: 'Runner-up · Reel',
+      banner: {
+        stats: [
+          { value: '1st', label: 'Runner-up finish' },
+          { value: 'NBS ×', label: 'Menstrupedia collab' },
+        ],
+        emblem: { type: 'medal', title: 'Awarded', subtitle: 'Menstrual Hygiene Day' },
+      },
       summary: 'Placed 1st Runner-Up in the Period Power Up Competition at Narayana Business School in collaboration with Menstrupedia.',
       tags: ['Social Awareness', 'Menstrupedia Collab', 'Storytelling', '1st Runner-Up'],
       photos: [
@@ -392,6 +528,7 @@ window.portfolio = {
           title: 'Menstrual Hygiene Day Initiative',
           highlight: 'NBS × Menstrupedia',
           body: 'Created as part of the Menstrual Hygiene Day Initiative at Narayana Business School in collaboration with Menstrupedia to challenge menstrual stigma.',
+          visual: 'social',
         },
         {
           kicker: '02 · Creative Direction',
@@ -433,7 +570,7 @@ window.portfolio = {
       date: 'June 2026 – Aug 2026',
       title: 'Influencer Marketing Intern',
       organization: 'Gen C Media',
-      description: 'Evaluated 500+ creator profiles, ran 30 daily outreach emails, signed two exclusive talent partnerships, and surveyed 102 respondents on influencer trust.',
+      description: 'Evaluated 500+ creator profiles, ran 30 daily outreach emails, brought 8+ creators under exclusive management, and surveyed 102 respondents on influencer trust.',
       photo: { src: 'assets/profile 2.jpeg', alt: 'Mayank Shrivastava beside a wall of open books', position: '50% 58%' },
     },
     {
